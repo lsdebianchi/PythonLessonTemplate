@@ -1,0 +1,143 @@
+ST. BRIGID CLINIC - WARD B - MONTHLY RECORDS
+Fictional training data. Any resemblance to real persons is coincidental.
+
+NOTE 01 - 02/11
+Patient: Maria Rossi, 38. Admitted via emergency with chest pain and shortness of breath.
+ECG normal. Pain described as sharp, worse when breathing in. No fever.
+Contact: daughter, +41 79 412 33 08.
+Plan: observation overnight, repeat bloodwork in the morning.
+Signed: Dr. Okafor
+
+NOTE 02 - 02/11
+Patient: Tom Keller, 71. Admitted with Fever (38.9) and productive cough.
+Chest X-ray shows a small infiltrate in the lower right lobe. Started on antibiotic therapy.
+Mr. Keller is hard of hearing, please speak slowly and face him.
+Contact: wife, +41 78 220 15 61.
+Signed: Dr. Lindqvist
+
+NOTE 03 - 03/11
+Patient: Maria Rossi. Night was calm. Pain reduced to 3/10.
+Troponin negative twice. Likely musculoskeletal pain.
+Ms. Rossi asked about returning to work at the café; advised one week of rest.
+Discharged at 14:00 with ibuprofen.
+Signed: Dr. Okafor
+
+NOTE 04 - 04/11
+Patient: Aisha Benali, 24. Abdominal pain, right lower quadrant, since yesterday evening.
+Mild fever (37.9). Ultrasound requested.
+Nurse Kellerman reports patient vomited twice during the night.
+Contact: partner, +41 76 903 44 12.
+Signed: Dr. Haddad
+
+NOTE 05 - 04/11
+Patient: Aisha Benali. Ultrasound consistent with appendicitis.
+Surgical team informed. Fasting from now. IV antibiotic started before surgery.
+Signed: Dr. Haddad
+
+NOTE 06 - 05/11
+Patient: Tom Keller. Fever going down (37.6). Cough still present but less productive.
+Appetite improving. Keller walked to the end of the corridor with a physio.
+Continue antibiotic, re-evaluate in 48h.
+Signed: Dr. Lindqvist
+
+NOTE 07 - 05/11
+Patient: Aisha Benali. Laparoscopic appendectomy performed without complications.
+Post-op pain well controlled. No fever.
+Signed: Dr. Okafor
+
+NOTE 08 - 06/11
+Patient: Pieter de Vries, 55. Tourist from Utrecht, admitted after a fall while hiking near Zürich.
+Swollen left ankle, severe pain when standing. X-ray: no fracture, grade 2 sprain.
+Speaks Dutch and English. Insurance documents still missing.
+Contact: brother in the Netherlands, +31 6 1234 5678. Hotel: +41 44 555 01 90.
+Signed: Dr. Haddad
+
+NOTE 09 - 06/11
+Patient: Pieter de Vries. Ankle immobilised. Crutches provided, physio session booked.
+Mr. de Vries is anxious about his flight home next Tuesday.
+Signed: Dr. Haddad
+
+NOTE 10 - 07/11
+Patient: Aisha Benali. Day 2 after surgery. Wound clean and dry. Pain 2/10.
+Eating light meals. Discharged with instructions to avoid lifting for two weeks.
+Signed: Dr. Okafor
+
+NOTE 11 - 08/11
+Patient: Lena Park, 9. Brought in by her father with high FEVER (39.8) and a rash on the arms.
+Fever started two days ago. Child is tired but alert and drinking well.
+Throat swab taken. Paediatric consult requested.
+Contact: father, +41 79 877 02 39.
+Signed: Dr. Lindqvist
+
+NOTE 12 - 08/11
+Patient: Lena Park. Swab positive for streptococcus. Scarlet fever confirmed.
+Started oral antibiotic. Lena likes dinosaurs; the play room has a dinosaur book.
+Signed: Dr. Lindqvist
+
+NOTE 13 - 09/11
+Patient: Tom Keller. Fever resolved. Oxygen saturation 96% on room air.
+Keller asked to call his wife; Nurse Kellerman helped with the phone.
+Plan: switch to oral antibiotic tomorrow if stable.
+Signed: Dr. Okafor
+
+NOTE 14 - 09/11
+Patient: Pieter de Vries. Walking with crutches independently.
+Insurance confirmed by phone. de Vries cleared to fly with a support boot.
+Discharged with pain medication and a letter for his GP in Utrecht.
+Signed: Dr. Haddad
+
+NOTE 15 - 10/11
+Patient: Lena Park. Fever down to 37.4. Rash fading.
+Eating ice cream, which she says is "medicine". Father staying overnight.
+Signed: Dr. Lindqvist
+
+NOTE 16 - 11/11
+Patient: Maria Rossi. Returned to the emergency department with recurring chest pain.
+Pain now also in the left shoulder. No fever. ECG unchanged.
+Ms. Rossi admits she went back to work at the café after two days.
+Contact: daughter, +41 79 412 33 08.
+Signed: Dr. Okafor
+
+NOTE 17 - 11/11
+Patient: Maria Rossi. Physio assessment: muscle strain from lifting heavy trays.
+Pain reproducible on pressure. Reassured. Rossi agrees to rest this time.
+Discharged with a referral to physiotherapy.
+Signed: Dr. Haddad
+
+NOTE 18 - 12/11
+Patient: Tom Keller. Stable on oral antibiotic. Walking the corridor twice a day.
+Mr. Keller is asking every hour when he can go home.
+Signed: Dr. Lindqvist
+
+NOTE 19 - 13/11
+Patient: Lena Park. No fever for 48h. Rash gone. Finished day 5 of antibiotic.
+Discharged home with her father. Must complete 10 days of antibiotic in total.
+Lena gave the nurses a drawing of a stegosaurus.
+Signed: Dr. Lindqvist
+
+NOTE 20 - 14/11
+Patient: Tom Keller. Chest X-ray shows clear improvement.
+Discharged home. Wife informed at +41 78 220 15 61. Follow-up with GP in one week.
+Signed: Dr. Okafor
+
+NOTE 21 - 18/11
+Patient: Aisha Benali. Came back for wound check. Small redness at the upper incision.
+No fever, no pus. Pain only when coughing. Reassured, no antibiotic needed.
+Benali asked when she can go back to the gym: in two more weeks.
+Signed: Dr. Haddad
+
+NOTE 22 - 22/11
+Patient: Pieter de Vries. Email from his GP in Utrecht: ankle healing well.
+No further action. File closed.
+Signed: Dr. Haddad
+
+NOTE 23 - 25/11
+Patient: Tom Keller. Phone follow-up with his wife. Keller is eating well and walking daily.
+Mild cough in the morning only. No fever. GP appointment confirmed.
+Signed: Dr. Okafor
+
+NOTE 24 - 29/11
+Ward summary for the month. Busiest week: 4-11 November.
+Main causes of admission: chest pain, fever with infection, abdominal pain, injury.
+Nurse Kellerman is thanked by the team for covering six extra night shifts.
+Signed: Dr. Okafor
