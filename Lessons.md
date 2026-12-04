@@ -113,7 +113,7 @@ vs code integrated tools
 Baisc commands
 init, clone, status
 add, add ., commit -m "mess"
-branch, switch -c [name]
+branch, branch -M main, switch -c [name]
 remote add origin [url]
 push, push -u origin [main]
 pull
